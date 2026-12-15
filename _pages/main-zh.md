@@ -113,6 +113,8 @@ redirect_from:
 
 ### 论文
 
+### 2027
+1. Qiyuan Wang, Zhen Long, Yi Fang, Lanlan Feng, Yazhou Ren, Yipeng Liu, Ce Zhu, "DART-IMVC: Dual-Level Adaptive Representation–Relation Tensor Learning for Incomplete Multi-View Clustering," The 41st Annual AAAI Conference on Artificial Intelligence, Montréal, Canada, February 16-23, 2027.
 
 ### 2026
 
