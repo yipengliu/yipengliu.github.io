@@ -101,7 +101,8 @@ His research interest is tensor computations for signal processing. He has publi
 
 
 ### 2027
-1. Qiyuan Wang, Zhen Long, Yi Fang, Lanlan Feng, Yazhou Ren, Yipeng Liu, Ce Zhu, "DART-IMVC: Dual-Level Adaptive Representation–Relation Tensor Learning for Incomplete Multi-View Clustering," The 41st Annual AAAI Conference on Artificial Intelligence, Montréal, Canada, February 16-23, 2027.
+1. Jie Chen, Yijun Su, Zhen Long, Ce Zhu, Chao Zhang, Anh Huy Phan, Yipeng Liu, “Irregular Block Term Decomposition for Multi-view Data Recovery，” IEEE Transactions on Knowledge and Data Engineering, 2027.
+2. Qiyuan Wang, Zhen Long, Yi Fang, Lanlan Feng, Yazhou Ren, Yipeng Liu, Ce Zhu, "DART-IMVC: Dual-Level Adaptive Representation–Relation Tensor Learning for Incomplete Multi-View Clustering," The 41st Annual AAAI Conference on Artificial Intelligence, Montréal, Canada, February 16-23, 2027.
 
 
 ### 2026
