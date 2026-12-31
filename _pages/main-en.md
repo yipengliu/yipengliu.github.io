@@ -106,7 +106,7 @@ His research interest is tensor computations for signal processing. He has publi
 
 ### 2026
 
-1. Jie Chen, Yijun Su, Zhen Long, Ce Zhu, Chao Zhang, Anh Huy Phan, Yipeng Liu, “Irregular Block Term Decomposition for Multi-view Data Recovery，” IEEE Transactions on Knowledge and Data Engineering, 2027.
+1. Jie Chen, Yijun Su, Zhen Long, Ce Zhu, Chao Zhang, Anh Huy Phan, Yipeng Liu, “Irregular Block Term Decomposition for Multi-view Data Recovery，” IEEE Transactions on Knowledge and Data Engineering, 2026.
 2. Yuan Fang, Yipeng Liu, Yang Liu, Chong-Yung Chi, Shengxi Li, Ce Zhu, "MULOR-Net: Multi-Branch Low-Rank Network for Spectral Compressive Imaging," IEEE Transactions on Computational Imaging, 2026.
 3. Chen Qing, Yujun Du, Ziming Liu, Rong Fan, Chao Zhang，Yipeng Liu, "LORTPCA: Learnable Online Robust Tensor Principal Component Analysis for Subspace Tracking," Pattern Recognition, 2026.
 4. Lei Chen, Jiani Liu,  Andre L. F. de Almeida, Ce Zhu, Yipeng Liu, "Implicit Neural Functional Tensor Train for Multivariate Function Approximation," Signal Processing, 2026.
