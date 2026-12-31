@@ -114,28 +114,28 @@ redirect_from:
 ### 论文
 
 ### 2027
-1.  Jie Chen, Yijun Su, Zhen Long, Ce Zhu, Chao Zhang, Anh Huy Phan, Yipeng Liu, “Irregular Block Term Decomposition for Multi-view Data Recovery，” IEEE Transactions on Knowledge and Data Engineering, 2027.
-2. Qiyuan Wang, Zhen Long, Yi Fang, Lanlan Feng, Yazhou Ren, Yipeng Liu, Ce Zhu, "DART-IMVC: Dual-Level Adaptive Representation–Relation Tensor Learning for Incomplete Multi-View Clustering," The 41st Annual AAAI Conference on Artificial Intelligence, Montréal, Canada, February 16-23, 2027.
+1.  Qiyuan Wang, Zhen Long, Yi Fang, Lanlan Feng, Yazhou Ren, Yipeng Liu, Ce Zhu, "DART-IMVC: Dual-Level Adaptive Representation–Relation Tensor Learning for Incomplete Multi-View Clustering," The 41st Annual AAAI Conference on Artificial Intelligence, Montréal, Canada, February 16-23, 2027.
 
 ### 2026
 
-1. Yuan Fang, Yipeng Liu, Yang Liu, Chong-Yung Chi, Shengxi Li, Ce Zhu, "MULOR-Net: Multi-Branch Low-Rank Network for Spectral Compressive Imaging," IEEE Transactions on Computational Imaging, 2026.
-2. Chen Qing, Yujun Du, Ziming Liu, Rong Fan, Chao Zhang，Yipeng Liu, "LORTPCA: Learnable Online Robust Tensor Principal Component Analysis for Subspace Tracking," Pattern Recognition, 2026.
-3. Lei Chen, Jiani Liu,  Andre L. F. de Almeida, Ce Zhu, Yipeng Liu, "Implicit Neural Functional Tensor Train for Multivariate Function Approximation," Signal Processing, 2026.
-4. Jiani Liu, Huyan Huang, Ce Zhu, Yipeng Liu, "Coupled Tensor Ring Completion," IEEE Transactions on Big Data, 2026.
-5. Hang Zhang, Ruituo Wu, Chao Zhang, Xinyu Lin, Frederic Dufaux, Ce Zhu, Yipeng Liu, "TGA3D: Texture-Geometry Admixture with Explicit 3D for Single-Image Novel View Synthesis," IEEE Transactions on Multimedia, 2026.
-6. Yuan Fang, Yipeng Liu, Zhen Long, Chong-Yung Chi, Ce Zhu, "Unfolding Degradation-Aware Transformer for Low-Light Hyperspectral Image Super-Resolution," IEEE Transactions on Computational Imaging, 2026.
-7. Ruituo Wu, Jiani Liu, Bing Li, Anh-Huy Phan, Ivan V. Oseledets, Ce Zhu, Yipeng Liu, "TERM Model: Tensor Ring Mixture Model for Density Estimation," IEEE Transactions on Big Data, 2026.
-8. Yating Zhang, Mengyuan Liao, Zehua Wang, Zhonghan Xu, Bowen Li, Binbin Zhang, Buyi Xu, Rongji Yang, Guoyun Zhou, Chong Wang, Jiujuan Li, Yuanming Chen, Shouxu Wang, Wei He, Yipeng Liu, Yan Hong, "Ultrasound-assisted SERS Imaging for chemical Visualization and Matching of Etomidate Contaminated Fingerprint," Analytical Chemistry, 2026.
-9. Nikolay Kalmykov; Razan Dibo; Kaiyu Shen; Xu Zhonghan; Anh Huy Phan; Yipeng Liu; Ivan Oseledets, "T-MLA: A Targeted Multiscale Log--Exponential Attack Framework for Neural Image Compression," Information Sciences, 2026.
-10. Salman Ahmadi-Asl, Naeim Rezaeian, André L.F. de Almeida, Yipeng Liu, "Fast randomized Kronecker tensor decomposition: Algorithms and error analysis," Journal of the Franklin Institute, vol. 363, no. 14, article no. 108924, 2026.
-11. Razan Dibo, Anton Bibin, Ashish Jha, Yujun Du,  Zhonghan Xu, Yipeng Liu, Anhhuy Phan, "Perception-Aware Nonlinear Log-Exp Attack on Neural Image Compression," Neurocomputing, 2026. 
-12. Yixin Gou, Zhen Long, Jianqiang Wang, Yipeng Liu, Xinyu Lin, Junhui Hou, Ce Zhu, ``Appearance-Semantic balanced 3D Feature Gaussian Representation," The 34th ACM International Conference on Multimedia (ACM MM 2027), Rio de Janeiro, Brazil, 10–14 November 2026.
-13. Fei He, Houji Du, Da Shen, Qun Wan, Chao Zhang and Yipeng Liu, "Multi-Class Imagined Speech Decoding by Band-Metric EEG Tensor Decomposition," The 18th International Conference on Signal Processing Systems (ICSPS 2026), Xiamen, China, October 23-26, 2026.
-14. Mengyuan Liao, Yuan Fang, Shengxi Li, Xiaolin Huang, Ce Zhu, Yipeng Liu, "QPNET: Quaternion Physics-Driven Neural Network for Underwater Polarized Image Recovery," 2026 IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP 2026), Barcelona, Spain, 4-8 May 2026.
-15. Zhijie Sun, Kang Tan, Weiting Ou, Chao Zhang, Yimao Sun, Ce Zhu, Yipeng Liu, "Low-Rank Weighted Amplitude and Phase Fusion for CSI-Fingerprint Localization," 2026 IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP 2026), Barcelona, Spain, 4-8 May 2026.
-16. Hongwei Guo, Lei Luo, Yipeng Liu, Ce Zhu, "Intelligent Video Coding: Learning-Based Paradigms and Standardization Trends," 2026 IEEE International Symposium on Broadband Multimedia Systems and Broadcasting (BMSB 2026), João Pessoa, Brazil, July 8–11, 2026.
-17. Houji Du, Fei He, Bo Liu, Ce Zhu, Yipeng Liu, "Robust Brain Structure Characterization via Tensor Subspace Learning on Minimal Representative Subset," 2026 IEEE International Conference on Multimedia and Expo (ICME 2026), Bangkok, Thailand, July 5 - 9, 2026.
+1. Jie Chen, Yijun Su, Zhen Long, Ce Zhu, Chao Zhang, Anh Huy Phan, Yipeng Liu, “Irregular Block Term Decomposition for Multi-view Data Recovery，” IEEE Transactions on Knowledge and Data Engineering, 2026.
+2. Yuan Fang, Yipeng Liu, Yang Liu, Chong-Yung Chi, Shengxi Li, Ce Zhu, "MULOR-Net: Multi-Branch Low-Rank Network for Spectral Compressive Imaging," IEEE Transactions on Computational Imaging, 2026.
+3. Chen Qing, Yujun Du, Ziming Liu, Rong Fan, Chao Zhang，Yipeng Liu, "LORTPCA: Learnable Online Robust Tensor Principal Component Analysis for Subspace Tracking," Pattern Recognition, 2026.
+4. Lei Chen, Jiani Liu,  Andre L. F. de Almeida, Ce Zhu, Yipeng Liu, "Implicit Neural Functional Tensor Train for Multivariate Function Approximation," Signal Processing, 2026.
+5. Jiani Liu, Huyan Huang, Ce Zhu, Yipeng Liu, "Coupled Tensor Ring Completion," IEEE Transactions on Big Data, 2026.
+6. Hang Zhang, Ruituo Wu, Chao Zhang, Xinyu Lin, Frederic Dufaux, Ce Zhu, Yipeng Liu, "TGA3D: Texture-Geometry Admixture with Explicit 3D for Single-Image Novel View Synthesis," IEEE Transactions on Multimedia, 2026.
+7. Yuan Fang, Yipeng Liu, Zhen Long, Chong-Yung Chi, Ce Zhu, "Unfolding Degradation-Aware Transformer for Low-Light Hyperspectral Image Super-Resolution," IEEE Transactions on Computational Imaging, 2026.
+8. Ruituo Wu, Jiani Liu, Bing Li, Anh-Huy Phan, Ivan V. Oseledets, Ce Zhu, Yipeng Liu, "TERM Model: Tensor Ring Mixture Model for Density Estimation," IEEE Transactions on Big Data, 2026.
+9. Yating Zhang, Mengyuan Liao, Zehua Wang, Zhonghan Xu, Bowen Li, Binbin Zhang, Buyi Xu, Rongji Yang, Guoyun Zhou, Chong Wang, Jiujuan Li, Yuanming Chen, Shouxu Wang, Wei He, Yipeng Liu, Yan Hong, "Ultrasound-assisted SERS Imaging for chemical Visualization and Matching of Etomidate Contaminated Fingerprint," Analytical Chemistry, 2026.
+10. Nikolay Kalmykov; Razan Dibo; Kaiyu Shen; Xu Zhonghan; Anh Huy Phan; Yipeng Liu; Ivan Oseledets, "T-MLA: A Targeted Multiscale Log--Exponential Attack Framework for Neural Image Compression," Information Sciences, 2026.
+11. Salman Ahmadi-Asl, Naeim Rezaeian, André L.F. de Almeida, Yipeng Liu, "Fast randomized Kronecker tensor decomposition: Algorithms and error analysis," Journal of the Franklin Institute, vol. 363, no. 14, article no. 108924, 2026.
+12. Razan Dibo, Anton Bibin, Ashish Jha, Yujun Du,  Zhonghan Xu, Yipeng Liu, Anhhuy Phan, "Perception-Aware Nonlinear Log-Exp Attack on Neural Image Compression," Neurocomputing, 2026. 
+13. Yixin Gou, Zhen Long, Jianqiang Wang, Yipeng Liu, Xinyu Lin, Junhui Hou, Ce Zhu, ``Appearance-Semantic balanced 3D Feature Gaussian Representation," The 34th ACM International Conference on Multimedia (ACM MM 2027), Rio de Janeiro, Brazil, 10–14 November 2026.
+14. Fei He, Houji Du, Da Shen, Qun Wan, Chao Zhang and Yipeng Liu, "Multi-Class Imagined Speech Decoding by Band-Metric EEG Tensor Decomposition," The 18th International Conference on Signal Processing Systems (ICSPS 2026), Xiamen, China, October 23-26, 2026.
+15. Mengyuan Liao, Yuan Fang, Shengxi Li, Xiaolin Huang, Ce Zhu, Yipeng Liu, "QPNET: Quaternion Physics-Driven Neural Network for Underwater Polarized Image Recovery," 2026 IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP 2026), Barcelona, Spain, 4-8 May 2026.
+16. Zhijie Sun, Kang Tan, Weiting Ou, Chao Zhang, Yimao Sun, Ce Zhu, Yipeng Liu, "Low-Rank Weighted Amplitude and Phase Fusion for CSI-Fingerprint Localization," 2026 IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP 2026), Barcelona, Spain, 4-8 May 2026.
+17. Hongwei Guo, Lei Luo, Yipeng Liu, Ce Zhu, "Intelligent Video Coding: Learning-Based Paradigms and Standardization Trends," 2026 IEEE International Symposium on Broadband Multimedia Systems and Broadcasting (BMSB 2026), João Pessoa, Brazil, July 8–11, 2026.
+18. Houji Du, Fei He, Bo Liu, Ce Zhu, Yipeng Liu, "Robust Brain Structure Characterization via Tensor Subspace Learning on Minimal Representative Subset," 2026 IEEE International Conference on Multimedia and Expo (ICME 2026), Bangkok, Thailand, July 5 - 9, 2026.
 
 #### 2025
 
